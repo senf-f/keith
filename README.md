@@ -35,7 +35,7 @@ To run `keith` from any directory (not just the project folder), install it as a
 uv tool install --editable .
 ```
 
-Then `keith` is available on your PATH everywhere. `--editable` means code changes take effect without reinstalling. If the command isn't found afterward, run `uv tool update-shell` once and reopen your terminal. Update or remove later with `uv tool upgrade keith` / `uv tool uninstall keith`.
+Then `keith` is available on your PATH everywhere. `--editable` means code changes take effect without reinstalling. If the command isn't found afterward, run `uv tool update-shell` once and reopen your terminal. To update, run `git pull` in the clone (then `uv sync` in case dependencies changed); the editable install picks up the new code without reinstalling, and any database changes are applied automatically the next time keith opens it. Remove it with `uv tool uninstall keith`.
 
 ## Usage
 
